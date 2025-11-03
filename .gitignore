@@ -1,0 +1,14 @@
+# Build artifacts
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+install_manifest.txt
+code
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
